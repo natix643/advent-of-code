@@ -3,8 +3,14 @@ package aoc.common
 data class Point(
     val x: Int,
     val y: Int
-) {
+) : Comparable<Point> {
     override fun toString() = "($x, $y)"
+
+    override fun compareTo(other: Point): Int {
+        return compareBy(Point::y)
+            .thenBy(Point::x)
+            .compare(this, other)
+    }
 }
 
 class Matrix<T>(
