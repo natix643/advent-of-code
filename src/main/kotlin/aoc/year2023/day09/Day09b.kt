@@ -3,7 +3,7 @@ package aoc.year2023.day09
 import aoc.common.expecting
 import aoc.year2023.Input
 
-object Day09b : Day09() {
+private object Day09b {
 
     fun extrapolateBackward(triangle: List<MutableList<Int>>) {
         for (i in triangle.size - 2 downTo 0) {
@@ -11,7 +11,7 @@ object Day09b : Day09() {
         }
     }
 
-    val result = Input.day09().sumOf {
+    val result = Input.day09.sumOf {
         val ints = parseLine(it)
         val triangle = generateTriangle(ints)
         extrapolateBackward(triangle)

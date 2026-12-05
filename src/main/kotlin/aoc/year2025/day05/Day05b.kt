@@ -3,7 +3,7 @@ package aoc.year2025.day05
 import aoc.common.expecting
 import aoc.year2025.Input
 
-object Day05b {
+private object Day05b {
 
     fun LongRange.size(): Long = last - first + 1
 

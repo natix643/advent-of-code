@@ -2,15 +2,15 @@ package aoc.year2023.day07
 
 import aoc.common.expecting
 import aoc.year2023.Input
-import aoc.year2023.day07.Day07.HandType.FIVE_OF_A_KIND
-import aoc.year2023.day07.Day07.HandType.FOUR_OF_A_KIND
-import aoc.year2023.day07.Day07.HandType.FULL_HOUSE
-import aoc.year2023.day07.Day07.HandType.HIGH_CARD
-import aoc.year2023.day07.Day07.HandType.ONE_PAIR
-import aoc.year2023.day07.Day07.HandType.THREE_OF_A_KIND
-import aoc.year2023.day07.Day07.HandType.TWO_PAIR
+import aoc.year2023.day07.HandType.FIVE_OF_A_KIND
+import aoc.year2023.day07.HandType.FOUR_OF_A_KIND
+import aoc.year2023.day07.HandType.FULL_HOUSE
+import aoc.year2023.day07.HandType.HIGH_CARD
+import aoc.year2023.day07.HandType.ONE_PAIR
+import aoc.year2023.day07.HandType.THREE_OF_A_KIND
+import aoc.year2023.day07.HandType.TWO_PAIR
 
-object Day07a : Day07() {
+private object Day07a {
 
     val cardStrengths: Map<Char, Int> =
         "23456789TJQKA".toCharArray().withIndex().associate { it.value to it.index }
@@ -45,7 +45,7 @@ object Day07a : Day07() {
         )
     }
 
-    val hands = Input.day07().map { parseHand(it) }
+    val hands = Input.day07.map { parseHand(it) }
     val result = hands
         .sortedWith(handComparator(cardStrengths))
         .mapIndexed { index, card -> (index + 1) * card.bid }

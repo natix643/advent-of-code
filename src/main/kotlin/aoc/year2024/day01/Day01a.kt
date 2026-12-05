@@ -4,7 +4,7 @@ import aoc.common.expecting
 import aoc.year2024.Input
 import kotlin.math.absoluteValue
 
-object Day01a {
+private object Day01a {
 
     val input = Input.day01
     val pairs = input.toPairs()

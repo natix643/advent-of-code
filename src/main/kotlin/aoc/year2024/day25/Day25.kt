@@ -75,7 +75,7 @@ fun fit(lockHeights: List<Int>, keyHeights: List<Int>): Boolean {
     }
 }
 
-object Day25 {
+private object Day25 {
     val input = Input.day25.joinToString("\n")
 
     val matrices = parseMatrices(input)

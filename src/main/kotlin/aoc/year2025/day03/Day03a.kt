@@ -3,7 +3,7 @@ package aoc.year2025.day03
 import aoc.common.expecting
 import aoc.year2025.Input
 
-object Day03a {
+private object Day03a {
 
     fun findJoltage(bank: List<Int>): Int {
         val first = bank.subList(0, bank.size - 1).max()

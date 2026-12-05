@@ -3,7 +3,7 @@ package aoc.year2025.day02
 import aoc.common.expecting
 import aoc.year2025.Input
 
-object Day02b {
+private object Day02b {
 
     fun String.isRepetitionOf(that: String): Boolean {
         return when {

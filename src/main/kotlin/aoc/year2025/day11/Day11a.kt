@@ -4,7 +4,7 @@ import aoc.common.expecting
 import aoc.year2025.Input
 import java.util.ArrayDeque
 
-object Day11a {
+private object Day11a {
 
     val example = """
         aaa: you hhh

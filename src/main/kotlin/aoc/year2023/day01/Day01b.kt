@@ -3,7 +3,7 @@ package aoc.year2023.day01
 import aoc.common.expecting
 import aoc.year2023.Input
 
-object Day01b {
+private object Day01b {
 
     val example = """
         two1nine
@@ -40,7 +40,7 @@ object Day01b {
         return builder.toString()
     }
 
-    val result = Input.day01()
+    val result = Input.day01
         .map { extractDigits(it) }
         .sumOf { "${it.first()}${it.last()}".toInt() }
 }

@@ -3,7 +3,7 @@ package aoc.year2024.day19
 import aoc.common.expecting
 import aoc.year2024.Input
 
-object Day19a {
+private object Day19a {
 
     fun isPossible(
         design: String,

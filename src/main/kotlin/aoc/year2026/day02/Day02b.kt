@@ -3,7 +3,7 @@ package aoc.year2026.day02
 import aoc.common.expecting
 import aoc.year2026.Input
 
-object Day02b {
+private object Day02b {
 
     val colors = "roygbv".toList()
     val distances = "612345".toList().map { it.digitToInt() }

@@ -6,7 +6,7 @@ import aoc.common.expecting
 import aoc.year2024.Input
 import kotlin.time.measureTimedValue
 
-object Day18b {
+private object Day18b {
 
     fun findFirstBlockingPoint(matrix: Matrix<Tile>, target: Point, points: List<Point>): Point? {
         for (point in points) {

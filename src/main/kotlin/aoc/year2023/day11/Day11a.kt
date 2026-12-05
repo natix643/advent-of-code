@@ -3,9 +3,9 @@ package aoc.year2023.day11
 import aoc.common.expecting
 import aoc.year2023.Input
 
-object Day11a : Day11() {
+private object Day11a {
 
-    val lines = Input.day11()
+    val lines = Input.day11
 
     val emptyRows = parseEmptyRows(lines)
     val emptyColumns = findEmptyColumns(lines)

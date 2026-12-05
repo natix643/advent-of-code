@@ -7,7 +7,7 @@ import kotlin.math.absoluteValue
 
 typealias PointPair = Pair<Point, Point>
 
-object Day09a {
+private object Day09a {
 
     fun generatePairs(points: List<Point>): List<PointPair> {
         val result = mutableListOf<PointPair>()

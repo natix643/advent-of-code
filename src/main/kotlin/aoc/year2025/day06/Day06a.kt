@@ -5,7 +5,7 @@ import aoc.common.expecting
 import aoc.common.product
 import aoc.year2025.Input
 
-object Day06a {
+private object Day06a {
 
     fun parseExpressions(lines: List<String>): List<List<String>> {
         val matrix = Matrix(items = lines.map {

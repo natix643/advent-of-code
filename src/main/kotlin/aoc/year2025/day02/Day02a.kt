@@ -3,7 +3,7 @@ package aoc.year2025.day02
 import aoc.common.expecting
 import aoc.year2025.Input
 
-object Day02a {
+private object Day02a {
 
     fun isInvalid(id: Long): Boolean {
         val string = id.toString()

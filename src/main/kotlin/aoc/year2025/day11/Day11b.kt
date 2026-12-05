@@ -3,7 +3,7 @@ package aoc.year2025.day11
 import aoc.common.expecting
 import aoc.year2025.Input
 
-object Day11b {
+private object Day11b {
 
     val example = """
         svr: aaa bbb

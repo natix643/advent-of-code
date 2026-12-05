@@ -4,7 +4,7 @@ import aoc.common.expecting
 import aoc.common.product
 import aoc.year2026.Input
 
-object Day01a {
+private object Day01a {
 
     fun solve(lines: List<String>) = lines
         .map { it.toInt() }

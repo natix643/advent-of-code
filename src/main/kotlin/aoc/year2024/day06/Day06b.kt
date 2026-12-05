@@ -20,7 +20,7 @@ import aoc.year2024.day06.Day06b.Tile.PATH_JUNCTION
 import aoc.year2024.day06.Day06b.Tile.PATH_VERTICAL
 import kotlin.time.measureTimedValue
 
-object Day06b {
+private object Day06b {
 
     val exampleObstacles = listOf(
         Point(3, 6),

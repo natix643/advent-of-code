@@ -4,7 +4,7 @@ import aoc.common.Point
 import aoc.common.expecting
 import aoc.year2024.Input
 
-object Day04b {
+private object Day04b {
 
     fun isMas(matrix: Matrix, middle: Point): Boolean {
         if (listOf(middle.x, middle.y).any { it == 0 || it == matrix.lastIndex }) {

@@ -3,7 +3,7 @@ package aoc.year2024.day09
 import aoc.common.expecting
 import aoc.year2024.Input
 
-object Day09a {
+private object Day09a {
 
     fun Disk.rearrange(): Disk {
         val result = toMutableList()

@@ -4,7 +4,7 @@ import aoc.common.Matrix
 import aoc.common.expecting
 import aoc.year2025.Input
 
-object Day04b {
+private object Day04b {
 
     fun removeAccessibleRolls(matrix: Matrix<Char>): Int {
         var count = 0

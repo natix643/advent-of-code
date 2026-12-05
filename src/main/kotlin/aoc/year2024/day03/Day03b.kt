@@ -3,7 +3,7 @@ package aoc.year2024.day03
 import aoc.common.expecting
 import aoc.year2024.Input
 
-object Day03b {
+private object Day03b {
 
     val example = listOf("xmul(2,4)&mul[3,7]!^don't()_mul(5,5)+mul(32,64](mul(11,8)undo()?mul(8,5))")
 

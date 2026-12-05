@@ -3,7 +3,7 @@ package aoc.year2025.day05
 import aoc.common.expecting
 import aoc.year2025.Input
 
-object Day05a {
+private object Day05a {
 
     fun parseIds(lines: List<String>): List<Long> {
         return lines

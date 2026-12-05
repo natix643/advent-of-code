@@ -3,7 +3,7 @@ package aoc.year2023.day13
 import aoc.common.expecting
 import aoc.year2023.Input
 
-object Day13a {
+private object Day13a {
 
     val example = """
         #.##..##.
@@ -88,7 +88,7 @@ object Day13a {
         }.toString()
     }
 
-    val patternLines = Input.day13().joinToString("\n")
+    val patternLines = Input.day13.joinToString("\n")
         .split("\n\n")
         .map { it.lines() }
 

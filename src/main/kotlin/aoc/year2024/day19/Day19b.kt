@@ -3,7 +3,7 @@ package aoc.year2024.day19
 import aoc.common.expecting
 import aoc.year2024.Input
 
-object Day19b {
+private object Day19b {
 
     fun countArrangements(design: String): Long {
         val memoized = memo[design]

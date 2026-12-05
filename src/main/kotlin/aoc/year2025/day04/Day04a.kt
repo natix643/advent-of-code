@@ -4,7 +4,7 @@ import aoc.common.Matrix
 import aoc.common.expecting
 import aoc.year2025.Input
 
-object Day04a {
+private object Day04a {
     val matrix = Matrix.parse(Input.day04)
     val result = findAccessibleRolls(matrix).size
 }

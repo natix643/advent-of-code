@@ -4,7 +4,7 @@ import aoc.common.expecting
 import aoc.common.product
 import aoc.year2025.Input
 
-object Day12 {
+private object Day12 {
 
     val example = """
         0:

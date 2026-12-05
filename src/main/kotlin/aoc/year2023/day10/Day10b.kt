@@ -3,7 +3,7 @@ package aoc.year2023.day10
 import aoc.common.expecting
 import aoc.year2023.Input
 
-object Day10b : Day10() {
+private object Day10b {
 
     val example0: List<String> = """
         .....
@@ -74,7 +74,7 @@ object Day10b : Day10() {
         return insideCount
     }
 
-    val lines = Input.day10()
+    val lines = Input.day10
     val maze = Maze(lines)
 
     val result = maze.let {

@@ -4,9 +4,9 @@ import aoc.common.expecting
 import aoc.year2023.Input
 import kotlin.math.pow
 
-object Day04a : Day04() {
+private object Day04a {
 
-    val result = parseCards(Input.day04()).sumOf {
+    val result = parseCards(Input.day04).sumOf {
         if (it.matches > 0) 2.0.pow(it.matches - 1).toInt()
         else 0
     }

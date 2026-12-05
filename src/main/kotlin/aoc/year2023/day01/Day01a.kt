@@ -3,7 +3,7 @@ package aoc.year2023.day01
 import aoc.common.expecting
 import aoc.year2023.Input
 
-object Day01a {
+private object Day01a {
 
     val example = """
         1abc2
@@ -12,7 +12,7 @@ object Day01a {
         treb7uchet
     """.trimIndent()
 
-    val result = Input.day01().sumOf { line ->
+    val result = Input.day01.sumOf { line ->
         val digits = line.filter { it.isDigit() }
         "${digits.first()}${digits.last()}".toInt()
     }

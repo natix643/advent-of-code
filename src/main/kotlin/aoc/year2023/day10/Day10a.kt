@@ -3,7 +3,7 @@ package aoc.year2023.day10
 import aoc.common.expecting
 import aoc.year2023.Input
 
-object Day10a : Day10() {
+private object Day10a {
 
     val example1: List<String> = """
         -L|F7
@@ -21,7 +21,7 @@ object Day10a : Day10() {
         LJ.LJ
     """.trimIndent().lines()
 
-    val lines = Input.day10()
+    val lines = Input.day10
     val maze = Maze(lines)
     val result = maze.runLoop()
 }

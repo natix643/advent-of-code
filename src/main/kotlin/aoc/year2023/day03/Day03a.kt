@@ -3,9 +3,9 @@ package aoc.year2023.day03
 import aoc.common.expecting
 import aoc.year2023.Input
 
-object Day03a : Day03() {
+private object Day03a {
 
-    val lines = Input.day03()
+    val lines = Input.day03
     val numbers = findNumbers(lines)
     val symbols = findSymbols(lines)
 

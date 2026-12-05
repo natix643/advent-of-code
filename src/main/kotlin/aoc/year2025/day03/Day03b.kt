@@ -3,7 +3,7 @@ package aoc.year2025.day03
 import aoc.common.expecting
 import aoc.year2025.Input
 
-object Day03b {
+private object Day03b {
 
     fun findJoltage(bank: List<Int>): Long {
         val result = StringBuilder()

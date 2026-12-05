@@ -3,7 +3,7 @@ package aoc.year2024.day02
 import aoc.common.expecting
 import aoc.year2024.Input
 
-object Day02a {
+private object Day02a {
 
     fun isReportSafe(report: IntList): Boolean {
         return report.steps().isSafe()

@@ -4,7 +4,7 @@ import aoc.common.expecting
 import aoc.year2023.Input
 import java.util.*
 
-object Day15b : Day15() {
+private object Day15b {
 
     class Hashmap {
         val boxes = Array(hashmapSize) { LinkedList<Lens>() }
@@ -56,7 +56,7 @@ object Day15b : Day15() {
         return result
     }
 
-    val steps = Input.day15().first().split(',')
+    val steps = Input.day15.first().split(',')
     val hashmap = parseHashmap(steps)
     val result = focusingPower(hashmap)
 }

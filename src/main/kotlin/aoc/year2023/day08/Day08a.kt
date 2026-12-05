@@ -3,7 +3,7 @@ package aoc.year2023.day08
 import aoc.common.expecting
 import aoc.year2023.Input
 
-object Day08a : Day08() {
+private object Day08a {
 
     val example1: List<String> = """
         RL
@@ -25,7 +25,7 @@ object Day08a : Day08() {
         ZZZ = (ZZZ, ZZZ)
     """.trimIndent().lines()
 
-    val lines = Input.day08()
+    val lines = Input.day08
     val instructions = parseInstructions(lines)
     val network = parseNetwork(lines)
 

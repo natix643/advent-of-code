@@ -3,7 +3,7 @@ package aoc.year2023.day05
 import aoc.common.expecting
 import aoc.year2023.Input
 
-object Day05a : Day05() {
+private object Day05a {
 
     fun getLocation(seed: Long): Long {
         var mapped = seed
@@ -13,7 +13,7 @@ object Day05a : Day05() {
         return mapped
     }
 
-    val input = Input.day05().joinToString("\n")
+    val input = Input.day05.joinToString("\n")
     val seeds = parseSeeds(input)
     val mappings = parseMappings(input)
 

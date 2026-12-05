@@ -9,7 +9,7 @@ import aoc.year2025.day07.Tile.SPACE
 import aoc.year2025.day07.Tile.SPLITTER
 import aoc.year2025.day07.Tile.START
 
-object Day07b {
+private object Day07b {
 
     fun simulateBeams(matrix: Matrix<Tile>): Long {
         var totalCount = 0L

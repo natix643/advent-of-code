@@ -3,7 +3,7 @@ package aoc.year2025.day08
 import aoc.common.expecting
 import aoc.year2025.Input
 
-object Day08b {
+private object Day08b {
 
     fun connectGraphs(nodes: List<Node>, edges: List<Edge>): Pair<Node, Node> {
         val graphsByNodes = mutableMapOf<Node, Graph>()

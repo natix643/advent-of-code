@@ -4,7 +4,7 @@ import aoc.common.expecting
 import aoc.year2023.Input
 import kotlin.math.min
 
-object Day04b : Day04() {
+private object Day04b {
 
     fun multiplyCards(cards: List<Card>) {
         for (i in 0..<cards.size - 1) {
@@ -20,7 +20,7 @@ object Day04b : Day04() {
         }
     }
 
-    val result = parseCards(Input.day04()).apply { multiplyCards(this) }
+    val result = parseCards(Input.day04).apply { multiplyCards(this) }
         .sumOf { it.copies }
 
 }

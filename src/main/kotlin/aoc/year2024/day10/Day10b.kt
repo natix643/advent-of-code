@@ -5,7 +5,7 @@ import aoc.common.Point
 import aoc.common.expecting
 import aoc.year2024.Input
 
-object Day10b {
+private object Day10b {
 
     val example1 = """
         .....0.
@@ -36,7 +36,16 @@ object Day10b {
         56789.
     """.trimIndent().lines()
 
-    val example4 = Day10a.example5
+    val example4 = """
+        89010123
+        78121874
+        87430965
+        96549874
+        45678903
+        32019012
+        01329801
+        10456732
+    """.trimIndent().lines()
 
     class Path(
         val last: Point,

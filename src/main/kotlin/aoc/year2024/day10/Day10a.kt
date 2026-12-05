@@ -5,7 +5,7 @@ import aoc.common.Point
 import aoc.common.expecting
 import aoc.year2024.Input
 
-object Day10a {
+private object Day10a {
 
     val example1 = """
         0123

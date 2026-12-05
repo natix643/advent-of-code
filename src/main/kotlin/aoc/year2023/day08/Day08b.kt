@@ -5,7 +5,7 @@ import aoc.year2023.Input
 import kotlin.math.max
 import kotlin.math.min
 
-object Day08b : Day08() {
+private object Day08b {
 
     val example: List<String> = """
         LR
@@ -31,7 +31,7 @@ object Day08b : Day08() {
         return result
     }
 
-    val lines = Input.day08()
+    val lines = Input.day08
     val instructions = parseInstructions(lines)
     val network = parseNetwork(lines)
 

@@ -5,7 +5,7 @@ import aoc.common.expecting
 import aoc.year2024.Input
 import kotlin.math.min
 
-object Day04a {
+private object Day04a {
 
     val regex = Regex("XMAS")
 

@@ -4,7 +4,7 @@ import aoc.common.expecting
 import aoc.year2024.Input
 import java.util.Collections.nCopies
 
-object Day09b {
+private object Day09b {
 
     fun defragment(disk: Disk): Disk {
         val result = disk.toMutableList()

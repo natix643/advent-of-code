@@ -3,7 +3,7 @@ package aoc.year2025.day01
 import aoc.common.expecting
 import aoc.year2025.Input
 
-object Day01b {
+private object Day01b {
 
     private fun countZeros(lines: List<String>): Int {
         var zeros = 0

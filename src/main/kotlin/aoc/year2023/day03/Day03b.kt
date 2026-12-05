@@ -3,9 +3,9 @@ package aoc.year2023.day03
 import aoc.common.expecting
 import aoc.year2023.Input
 
-object Day03b : Day03() {
+private object Day03b {
 
-    val lines = Input.day03()
+    val lines = Input.day03
     val numbers = findNumbers(lines)
     val gears = findSymbols(lines).filter { it.value == "*" }
 

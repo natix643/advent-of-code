@@ -15,7 +15,7 @@ import aoc.year2024.day06.Day06a.Tile.VISITED
 import aoc.year2024.day06.Day06a.duration
 import kotlin.time.measureTime
 
-object Day06a {
+private object Day06a {
 
     enum class Tile(val char: Char) {
 

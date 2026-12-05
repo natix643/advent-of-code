@@ -4,7 +4,7 @@ import aoc.common.expecting
 import aoc.year2024.Input
 import java.util.TreeMap
 
-object Day11b {
+private object Day11b {
 
     fun List<Long>.histogram(): Map<Long, Long> {
         return groupingBy { it }

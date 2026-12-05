@@ -3,7 +3,7 @@ package aoc.year2024.day11
 import aoc.common.expecting
 import aoc.year2024.Input
 
-object Day11a {
+private object Day11a {
 
     fun print(stones: List<Long>) {
         println(stones.joinToString(" "))

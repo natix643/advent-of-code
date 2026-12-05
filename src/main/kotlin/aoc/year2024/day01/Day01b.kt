@@ -3,7 +3,7 @@ package aoc.year2024.day01
 import aoc.common.expecting
 import aoc.year2024.Input
 
-object Day01b {
+private object Day01b {
 
     val input = Input.day01
     val pairs = input.toPairs()

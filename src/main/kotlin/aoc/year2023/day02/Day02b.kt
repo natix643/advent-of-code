@@ -3,7 +3,7 @@ package aoc.year2023.day02
 import aoc.common.expecting
 import aoc.year2023.Input
 
-object Day02b : Day02() {
+private object Day02b {
 
     fun Game.minimumSet() = Set(
         red = sets.maxOf { it.red },
@@ -11,7 +11,7 @@ object Day02b : Day02() {
         blue = sets.maxOf { it.blue }
     )
 
-    val result = Input.day02()
+    val result = Input.day02
         .map { parseGame(it).minimumSet() }
         .sumOf { it.red * it.green * it.blue }
 }

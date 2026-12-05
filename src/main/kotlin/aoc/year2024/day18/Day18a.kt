@@ -6,7 +6,7 @@ import aoc.common.expecting
 import aoc.year2024.Input
 import kotlin.time.measureTimedValue
 
-object Day18a {
+private object Day18a {
 
     fun printMatrixWithPath(matrix: Matrix<Tile>, path: List<Point>) {
         val formatted = matrix.format { point, item ->

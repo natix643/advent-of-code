@@ -3,7 +3,7 @@ package aoc.year2024.day07
 import aoc.common.expecting
 import aoc.year2024.Input
 
-object Day07b {
+private object Day07b {
 
     val input = Input.day07
     val equations = parseEquations(input)

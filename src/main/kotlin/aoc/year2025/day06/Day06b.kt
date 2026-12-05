@@ -4,7 +4,7 @@ import aoc.common.expecting
 import aoc.common.product
 import aoc.year2025.Input
 
-object Day06b {
+private object Day06b {
 
     data class Expression(
         val operator: String,
