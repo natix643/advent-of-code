@@ -8,9 +8,14 @@ private object Day03b {
 
     fun Point.rotate90Clockwise() = Point(x = -y, y = x)
 
-    operator fun Point.plus(vector: Point) = Point(
-        x = this.x + vector.x,
-        y = this.y + vector.y
+    operator fun Point.plus(that: Point) = Point(
+        x = this.x + that.x,
+        y = this.y + that.y
+    )
+
+    operator fun Point.minus(that: Point) = Point(
+        x = this.x - that.x,
+        y = this.y - that.y
     )
 
     val example1square = """
@@ -55,17 +60,12 @@ private object Day03b {
         return candidates
     }
 
-    fun distanceVector(from: Point, to: Point) = Point(
-        x = to.x - from.x,
-        y = to.y - from.y
-    )
-
     fun findSquares(forest: Forest): List<Square> {
         val squares = mutableListOf<Square>()
 
         for (corner1 in forest.trees) {
             for (corner2 in findCorner2Candidates(forest, corner1)) {
-                val vector1 = distanceVector(corner1, corner2)
+                val vector1 = corner2 - corner1
                 val vector2 = vector1.rotate90Clockwise()
 
                 val corner3 = corner1 + vector2
