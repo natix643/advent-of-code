@@ -11,6 +11,16 @@ data class Point(
             .thenBy(Point::x)
             .compare(this, other)
     }
+
+    operator fun plus(that: Point) = Point(
+        x = this.x + that.x,
+        y = this.y + that.y
+    )
+
+    operator fun minus(that: Point) = Point(
+        x = this.x - that.x,
+        y = this.y - that.y
+    )
 }
 
 class Matrix<T>(

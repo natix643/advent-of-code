@@ -8,16 +8,6 @@ private object Day03b {
 
     fun Point.rotate90Clockwise() = Point(x = -y, y = x)
 
-    operator fun Point.plus(that: Point) = Point(
-        x = this.x + that.x,
-        y = this.y + that.y
-    )
-
-    operator fun Point.minus(that: Point) = Point(
-        x = this.x - that.x,
-        y = this.y - that.y
-    )
-
     val example1square = """
         .#...
         ....#
