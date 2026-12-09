@@ -1,14 +1,6 @@
 package aoc.year2023.day10
 
-fun beautify(char: Char): Char = when (char) {
-    'F' -> '┌'
-    '-' -> '─'
-    '7' -> '┐'
-    '|' -> '│'
-    'J' -> '┘'
-    'L' -> '└'
-    else -> char
-}
+import aoc.common.beautify
 
 data class Coords(
     val x: Int,
@@ -96,7 +88,7 @@ class Maze(lines: List<String>) {
             for (tile in row) {
                 val char = when {
                     showDistances && tile.distance != null -> tile.distance.toString().last()
-                    beautify -> beautify(tile.char)
+                    beautify -> tile.char.beautify()
                     else -> tile.char
                 }
                 print(char)

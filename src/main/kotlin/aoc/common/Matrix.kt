@@ -26,6 +26,9 @@ data class Point(
 class Matrix<T>(
     private val items: List<MutableList<T>>
 ) {
+    val height get() = items.size
+    val width get() = items[0].size
+
     fun rows(): List<List<T>> = items
 
     fun columns(): List<List<T>> {
@@ -77,7 +80,7 @@ class Matrix<T>(
     }
 
     fun findAll(value: T): List<Point> {
-        return findAll { item, point -> item == value }
+        return findAll { item, _ -> item == value }
     }
 
     fun findAll(predicate: (T, Point) -> Boolean): List<Point> {
@@ -85,6 +88,14 @@ class Matrix<T>(
             items[y].indices.mapNotNull { x ->
                 val point = Point(x, y)
                 if (predicate(items[y][x], point)) point else null
+            }
+        }
+    }
+
+    fun forEach(action: (item: T, point: Point) -> Unit) {
+        for (y in items.indices) {
+            for (x in items[y].indices) {
+                action(items[y][x], Point(x, y))
             }
         }
     }
@@ -133,4 +144,16 @@ class Matrix<T>(
         }
     }
 
+}
+
+fun Char.beautify(): Char = when (this) {
+    'F' -> '┌'
+    '-' -> '─'
+    '7' -> '┐'
+    '|' -> '│'
+    'J' -> '┘'
+    'L' -> '└'
+    '.' -> '·'
+    '#' -> '▓'
+    else -> this
 }
