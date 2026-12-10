@@ -3,6 +3,7 @@ package aoc.year2026.day09
 import aoc.common.Matrix
 import aoc.common.Point
 import aoc.common.beautify
+import aoc.common.expecting
 import aoc.year2026.Input
 
 private object Day09a {
@@ -108,8 +109,8 @@ private object Day09a {
             matrix.left(point) in setOf('-', 'F', 'L')
                 && matrix.right(point) in setOf('-', 'J', '7') -> true
 
-            matrix.up(point) in setOf(null, '-', 'J', 'L')
-                && matrix.down(point) in setOf(null, '-', 'F', '7') -> true
+            matrix.up(point) in setOf(null, '#', '-', 'J', 'L')
+                && matrix.down(point) in setOf(null, '#', '-', 'F', '7') -> true
 
             else -> false
         }
@@ -120,8 +121,8 @@ private object Day09a {
             matrix.up(point) in setOf('|', 'F', '7')
                 && matrix.down(point) in setOf('|', 'J', 'L') -> true
 
-            matrix.left(point) in setOf(null, '|', 'J', '7')
-                && matrix.right(point) in setOf(null, '|', 'F', 'L') -> true
+            matrix.left(point) in setOf(null, '#', '|', 'J', '7')
+                && matrix.right(point) in setOf(null, '#', '|', 'F', 'L') -> true
 
             else -> false
         }
@@ -157,5 +158,5 @@ private object Day09a {
 }
 
 fun main() {
-    println(Day09a.result)
+    println(Day09a.result.expecting(7991196083))
 }
